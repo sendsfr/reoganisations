@@ -1,0 +1,17 @@
+smtp.cegetel.net:587,fredston@cegetel.net,snatchou05
+smtp.neuf.fr:587,mehdib@neuf.fr,mehdi2010
+smtp.club-internet.fr:587,thierry.dutus1@club-internet.fr,oriane
+smtp.vetorial.net:587,bmx@vetorial.net,clone
+mail.arcor.de:587,lin.dy@arcor.de,giessen
+smtp.robertolerda.com:587,business@robertolerda.com,ulmotor
+smtp.wuzhong.com:587,dly@wuzhong.com,April5009
+smtp.wanadoo.fr:587,arlande1@wanadoo.fr,Arlande01
+smtp.sfr.fr:587,guy.vasseur13@sfr.fr,pommes12
+smtp.wanadoo.fr:587,eric.mastrotto@wanadoo.fr,Mastro10
+smtp.wanadoo.fr:587,mk.ings@wanadoo.fr,objeta23
+smtp.wanadoo.fr:587,francis.chabot0737@wanadoo.fr,francis110964
+smtp.orange.fr:587,thierryg@orange.fr,Emmaxime12
+smtp.orange.fr:587,bendicho.renefrancoise@orange.fr,Sarlat24200
+smtp.orange.fr:587,jo.alain77@orange.fr,Cassandre77
+smtp.sina.com:587,dxywhy2000@sina.com,dxy201314
+smtp.sina.com:587,ciweiqq@sina.com,jksazb51929
